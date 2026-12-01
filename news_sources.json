@@ -1,0 +1,650 @@
+{
+    "version": "1.0",
+    "articles_per_source": 20,
+    "max_workers": 8,
+    "collection_interval": 1800,
+    "sources": [
+        {
+            "name": "中新网-时政",
+            "category": "国内时政",
+            "type": "rss",
+            "url": "https://www.chinanews.com.cn/rss/china.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "中新网-要闻",
+            "category": "国内时政",
+            "type": "rss",
+            "url": "https://www.chinanews.com.cn/rss/importnews.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "中新网-理论",
+            "category": "国内时政",
+            "type": "rss",
+            "url": "https://www.chinanews.com.cn/rss/theory.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "中新网-法治",
+            "category": "国内时政",
+            "type": "rss",
+            "url": "https://www.chinanews.com.cn/rss/fz.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "中新网-一带一路",
+            "category": "国内时政",
+            "type": "rss",
+            "url": "https://www.chinanews.com.cn/rss/ydyl.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "中新网-国际",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://www.chinanews.com.cn/rss/world.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "中新网-东西问",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://www.chinanews.com.cn/rss/dxw.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "BBC中文",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "BBC国际",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "language": "en",
+            "enabled": true
+        },
+        {
+            "name": "BBC美国",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+            "language": "en",
+            "enabled": true
+        },
+        {
+            "name": "BBC欧洲",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+            "language": "en",
+            "enabled": true
+        },
+        {
+            "name": "德国之声中文",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://rss.dw.com/rdf/rss-chi-all",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "法国国际广播电台",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://www.rfi.fr/cn/rss",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "英国卫报",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://www.theguardian.com/world/rss",
+            "language": "en",
+            "enabled": true
+        },
+        {
+            "name": "NHK日本",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
+            "language": "ja",
+            "enabled": true
+        },
+        {
+            "name": "韩联社",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://www.yna.co.kr/rss/news.xml",
+            "language": "ko",
+            "enabled": true
+        },
+        {
+            "name": "中新网-财经",
+            "category": "财经金融",
+            "type": "rss",
+            "url": "https://www.chinanews.com.cn/rss/finance.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "BBC财经",
+            "category": "财经金融",
+            "type": "rss",
+            "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+            "language": "en",
+            "enabled": true
+        },
+        {
+            "name": "经济学人",
+            "category": "财经金融",
+            "type": "rss",
+            "url": "https://www.economist.com/finance-and-economics/rss.xml",
+            "language": "en",
+            "enabled": true
+        },
+        {
+            "name": "美联储",
+            "category": "财经金融",
+            "type": "rss",
+            "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+            "language": "en",
+            "enabled": true
+        },
+        {
+            "name": "欧洲央行",
+            "category": "财经金融",
+            "type": "rss",
+            "url": "https://www.ecb.europa.eu/rss/press.html",
+            "language": "en",
+            "enabled": true
+        },
+        {
+            "name": "少数派",
+            "category": "AI科技",
+            "type": "rss",
+            "url": "https://sspai.com/feed",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "IT之家",
+            "category": "AI科技",
+            "type": "rss",
+            "url": "https://www.ithome.com/rss/",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "Solidot",
+            "category": "AI科技",
+            "type": "rss",
+            "url": "https://www.solidot.org/index.rss",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "阮一峰",
+            "category": "AI科技",
+            "type": "rss",
+            "url": "https://www.ruanyifeng.com/blog/atom.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "中国新闻网",
+            "category": "综合资讯",
+            "type": "rss",
+            "url": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "中新网-社会",
+            "category": "综合资讯",
+            "type": "rss",
+            "url": "https://www.chinanews.com.cn/rss/society.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "人民网-时政",
+            "category": "国内时政",
+            "type": "rss",
+            "url": "http://www.people.com.cn/rss/politics.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "人社部-政策法规",
+            "category": "国内时政",
+            "type": "rss",
+            "url": "http://www.mohrss.gov.cn/gkml/xxgk/rss.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "韩联社-中文要闻",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://cn.yna.co.kr/RSS/news.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "韩联社-政治",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://cn.yna.co.kr/RSS/politics.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "韩联社-经济",
+            "category": "财经金融",
+            "type": "rss",
+            "url": "https://cn.yna.co.kr/RSS/economy.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "韩联社-中韩关系",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://cn.yna.co.kr/RSS/china-relationship.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "韩联社-朝鲜半岛",
+            "category": "国际政治",
+            "type": "rss",
+            "url": "https://cn.yna.co.kr/RSS/nk.xml",
+            "language": "zh",
+            "enabled": true
+        },
+        {
+            "name": "Hacker News",
+            "category": "AI科技",
+            "type": "hackernews_api",
+            "url": "https://hacker-news.firebaseio.com/v0",
+            "language": "en",
+            "enabled": true
+        },
+        {
+        "name": "科学网-基础科学",
+        "category": "自然科学",
+        "type": "rss",
+        "url": "http://www.sciencenet.cn/xml/field.aspx?di=7",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "科学网-生命科学",
+        "category": "自然科学",
+        "type": "rss",
+        "url": "http://www.sciencenet.cn/xml/field.aspx?di=3",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "Nature",
+        "category": "自然科学",
+        "type": "rss",
+        "url": "https://www.nature.com/nature.rss",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "Science News",
+        "category": "自然科学",
+        "type": "rss",
+        "url": "https://www.science.org/rss/news_current.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "Quanta Magazine",
+        "category": "自然科学",
+        "type": "rss",
+        "url": "https://api.quantamagazine.org/feed/",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "ScienceDaily",
+        "category": "自然科学",
+        "type": "rss",
+        "url": "https://www.sciencedaily.com/rss/top/science.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "泛科学",
+        "category": "自然科学",
+        "type": "rss",
+        "url": "https://pansci.asia/feed",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "PsyPost",
+        "category": "心理学",
+        "type": "rss",
+        "url": "https://www.psypost.org/feed/",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "ScienceDaily-心理学",
+        "category": "心理学",
+        "type": "rss",
+        "url": "https://www.sciencedaily.com/rss/mind_brain/psychology.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "ScienceDaily-神经科学",
+        "category": "心理学",
+        "type": "rss",
+        "url": "https://www.sciencedaily.com/rss/mind_brain/neuroscience.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "皮尤研究中心",
+        "category": "社会学",
+        "type": "rss",
+        "url": "https://www.pewresearch.org/publications/feed/",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "Social Science Space",
+        "category": "社会学",
+        "type": "rss",
+        "url": "https://www.socialsciencespace.com/feed/",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "科学网-人文社科",
+        "category": "社会学",
+        "type": "rss",
+        "url": "http://www.sciencenet.cn/xml/blog.aspx?di=10",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "沃顿商学院",
+        "category": "管理学",
+        "type": "rss",
+        "url": "https://knowledge.wharton.upenn.edu/feed/",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "MIT斯隆管理评论",
+        "category": "管理学",
+        "type": "rss",
+        "url": "https://sloanreview.mit.edu/feed/",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "科学网-政策管理",
+        "category": "管理学",
+        "type": "rss",
+        "url": "http://www.sciencenet.cn/xml/field.aspx?di=5",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "斯坦福法学院",
+        "category": "法律",
+        "type": "rss",
+        "url": "https://law.stanford.edu/blog/legal_aggregate/feed",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "Lawfare-刑事司法与法治",
+        "category": "法律",
+        "type": "rss",
+        "url": "https://www.lawfaremedia.org/feeds/criminal-justice-rule-of-law",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "华东师大学报-哲学法政",
+        "category": "法律",
+        "type": "rss",
+        "url": "https://xbzs.ecnu.edu.cn/CN/rss_lm_511_1000-5579.xml",
+        "language": "zh",
+        "enabled": true
+    },
+     {
+        "name": "JAMA-医学研究",
+        "category": "医学健康",
+        "type": "rss",
+        "url": "https://jamanetwork.com/rss/site_3/latestIssue_67.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "英国医学杂志BMJ",
+        "category": "医学健康",
+        "type": "rss",
+        "url": "https://www.bmj.com/rss/recent.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "世界卫生组织WHO",
+        "category": "医学健康",
+        "type": "rss",
+        "url": "https://www.who.int/rss-feeds/news-english.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "科学网-医药健康",
+        "category": "医学健康",
+        "type": "rss",
+        "url": "http://www.sciencenet.cn/xml/field.aspx?di=6",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "中新网-健康",
+        "category": "医学健康",
+        "type": "rss",
+        "url": "https://www.chinanews.com.cn/rss/health.xml",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "中新网-文化",
+        "category": "历史文化",
+        "type": "rss",
+        "url": "https://www.chinanews.com.cn/rss/culture.xml",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "Smithsonian-历史",
+        "category": "历史文化",
+        "type": "rss",
+        "url": "https://www.smithsonianmag.com/rss/history/",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "JSTOR Daily",
+        "category": "历史文化",
+        "type": "rss",
+        "url": "https://daily.jstor.org/feed/",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "研之有物",
+        "category": "历史文化",
+        "type": "rss",
+        "url": "http://research.sinica.edu.tw/feed/",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "Aeon",
+        "category": "哲学思想",
+        "type": "rss",
+        "url": "https://aeon.co/feed.rss",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "Daily Nous",
+        "category": "哲学思想",
+        "type": "rss",
+        "url": "https://dailynous.com/feed/",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "华东师大学报-政治哲学",
+        "category": "哲学思想",
+        "type": "rss",
+        "url": "https://xbzs.ecnu.edu.cn/CN/rss_lm_506_1000-5579.xml",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "IEEE Spectrum",
+        "category": "工程技术",
+        "type": "rss",
+        "url": "https://spectrum.ieee.org/feeds/feed.rss",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "科学网-工程技术",
+        "category": "工程技术",
+        "type": "rss",
+        "url": "http://www.sciencenet.cn/xml/field.aspx?di=8",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "MIT-能源研究",
+        "category": "电力能源",
+        "type": "rss",
+        "url": "https://news.mit.edu/rss/topic/energy",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "美国能源信息署EIA",
+        "category": "电力能源",
+        "type": "rss",
+        "url": "https://www.eia.gov/rss/todayinenergy.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "PV Magazine",
+        "category": "电力能源",
+        "type": "rss",
+        "url": "https://www.pv-magazine.com/feed",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "OpenAI官方",
+        "category": "人工智能",
+        "type": "rss",
+        "url": "https://openai.com/news/rss.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "Google DeepMind",
+        "category": "人工智能",
+        "type": "rss",
+        "url": "https://deepmind.google/blog/rss.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "Hugging Face",
+        "category": "人工智能",
+        "type": "rss",
+        "url": "https://huggingface.co/blog/feed.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "MIT-人工智能",
+        "category": "人工智能",
+        "type": "rss",
+        "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "美国国家经济研究局NBER",
+        "category": "经济学",
+        "type": "rss",
+        "url": "https://www.nber.org/rss/new.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "科学网-资源环境",
+        "category": "地理环境",
+        "type": "rss",
+        "url": "http://www.sciencenet.cn/xml/field.aspx?di=10",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "BBC-科学与环境",
+        "category": "地理环境",
+        "type": "rss",
+        "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+        "language": "en",
+        "enabled": true
+    },
+    {
+        "name": "科学网-人才高教",
+        "category": "教育科研",
+        "type": "rss",
+        "url": "http://www.sciencenet.cn/xml/news-0.aspx?di=9",
+        "language": "zh",
+        "enabled": true
+    },
+    {
+        "name": "科学网-科研笔记",
+        "category": "教育科研",
+        "type": "rss",
+        "url": "http://www.sciencenet.cn/xml/blog.aspx?di=1",
+        "language": "zh",
+        "enabled": true
+    }
+
+
+    ]
+}

@@ -1,0 +1,31 @@
+# Local settings and credentials
+.env*
+!/.env.example
+user_profile.json
+.venv/
+venv/
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.DS_Store
+
+# Private runtime state and exports
+*.db*
+*.sqlite*
+*.log
+*.log.*
+*.tmp
+*.zip
+/ai_jobs/
+/demo-output/
+/dashboard*.png
+/ai_dashboard.json
+/news_cache.json
+/preprocessed*.json
+/classified*.json
+/eval_news.json
+/*_local/
+*.bak

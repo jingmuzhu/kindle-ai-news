@@ -1,0 +1,5 @@
+# Direct runtime dependencies. urllib3 is imported by news.py.
+feedparser>=6.0,<7
+Pillow>=10.4,<14
+requests>=2.32.4,<3
+urllib3>=2.2,<3
